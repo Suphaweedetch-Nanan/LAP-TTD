@@ -11,4 +11,11 @@ class GreetingTest {
         String result = greeting.hello("World");
         assertEquals("Hello, World!", result);
     }
+
+    @Test
+    void testHelloNull() {
+        Greeting greeting = new Greeting();
+        String result = greeting.hello(null);
+        assertEquals("Hello, my friend.", result);
+    }
 }
